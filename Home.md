@@ -26,9 +26,7 @@ The diagram will include at least three actors, five use cases, and UML relation
 Refining the Opportunity Discovery Feature:
 
 Internship Discovery Story Board
-![alt](
-<img width="1032" height="950" alt="Screenshot 2026-10-28 133839" src="https://github.com/user-attachments/assets/c33bd7d0-b601-47ca-8484-d60ff508b3ce" />
-)
+![alt]()
 
 ## Project Management
 
