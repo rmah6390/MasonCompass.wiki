@@ -26,7 +26,7 @@ The diagram will include at least three actors, five use cases, and UML relation
 Refining the Opportunity Discovery Feature:
 
 Internship Discovery Story Board
-![alt]()
+[Internshi](https://www.figma.com/make/NNOFUiy5sYneuBr7FEUg8l/Internship-Discovery-Storyboard?t=FpJAwuuW7orbbCnd-1)
 
 ## Project Management
 
