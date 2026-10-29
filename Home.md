@@ -14,12 +14,25 @@ MasonCompass is a proposed student resource and opportunity discovery platform d
 4. **Saved Opportunities & Deadline Tracking**: Save opportunities and keep track of important deadlines.
 
 ## Use Case Diagram
+The use-case diagram illustrates how different users interact with MasonCompass. The main actor is the GMU Student, who can create and update a profile, receive personalized recommendations, search and filter opportunities, check eligibility, and save opportunities to track deadlines.
 
-The use case diagram and its descriptions will document how different actors interact with MasonCompass.
+The diagram also includes the Opportunity Provider and System Administrator as supporting actors responsible for managing opportunity information, subject to the team's agreed system scope.
 
-The diagram will include at least three actors, five use cases, and UML relationships.
+The diagram shows the main interactions between these actors and the MasonCompass system.
+Use Case Diagram: 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/9524aadc-8545-4e4e-a188-3ba2a4f5e26d" />
 
-**Responsible Team Member:** Taj Dhaliwal
+User Workflow:
+
+The MasonCompass workflow begins when a GMU student accesses the platform and creates a profile by entering their major, interests, skills, and career goals. After saving the profile, the student can view personalized opportunity recommendations based on their information.
+
+Students can also search for opportunities and apply filters to find internships, scholarships, research opportunities, and campus resources. After selecting an opportunity, they can review its details, check eligibility requirements, and view suggested steps to meet any missing qualifications.
+
+Students can save opportunities they are interested in and track upcoming deadlines. They can also return to their profile at any time to update their information, which helps keep future recommendations relevant.
+
+Workflow:
+
+Open MasonCompass → Create or Update Profile → View Recommendations → Search and Filter Opportunities → View Opportunity Details → Check Eligibility → View Pathway → Save Opportunities → Track Deadlines
 
 ## Sprint 1: Story Boards
 
