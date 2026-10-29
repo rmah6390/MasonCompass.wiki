@@ -13,6 +13,12 @@ MasonCompass is a proposed student resource and opportunity discovery platform d
 3. **Eligibility Checker & Pathway Planner**: Check eligibility requirements and identify steps toward qualifying for opportunities.
 4. **Saved Opportunities & Deadline Tracking**: Save opportunities and keep track of important deadlines.
 
+## System Overview and Architecture
+
+MasonCompass uses a proposed three-tier architecture consisting of a React/TypeScript frontend, Python/FastAPI backend, and PostgreSQL database.
+
+For the complete architecture diagram, component descriptions, and system workflow, see the [System Overview and Architecture](System-Overview-and-Architecture) page.
+  
 ## Use Case Diagram
 The use-case diagram illustrates how different users interact with MasonCompass. The main actor is the GMU Student, who can create and update a profile, receive personalized recommendations, search and filter opportunities, check eligibility, and save opportunities to track deadlines.
 
