@@ -55,6 +55,6 @@ Research Opportunity Discovery:
 
 ## Project Management
 
-[[View MasonCompass Scrum Development Project](https://github.com/users/rmah6390/projects/4/views/4)](https://github.com/users/rmah6390/projects/4/views/4)
+[View MasonCompass Scrum Development Project](https://github.com/users/rmah6390/projects/4/views/4)
 
-[[View GitHub Repository](https://github.com/rmah6390/MasonCompass)](https://github.com/rmah6390/MasonCompass)
+[View GitHub Repository](https://github.com/rmah6390/MasonCompass)
