@@ -28,6 +28,10 @@ Refining the Opportunity Discovery Feature:
 Internship Discovery Story Board
 [Internshi](https://www.figma.com/make/NNOFUiy5sYneuBr7FEUg8l/Internship-Discovery-Storyboard?t=FpJAwuuW7orbbCnd-1)
 
+Student Profile Creation and Updates:
+[Student Profile](https://www.figma.com/make/FkfLsNtpjL8LSIIKSAVXTo/MasonCompass-Profile-Storyboard?code-node-id=0-6&p=f&t=6AzLzaG5wl1XGAS6-0&fullscreen=1)
+
+
 ## Project Management
 
 [[View MasonCompass Scrum Development Project](https://github.com/users/rmah6390/projects/4/views/4)](https://github.com/users/rmah6390/projects/4/views/4)
