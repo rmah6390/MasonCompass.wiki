@@ -35,6 +35,8 @@ Workflow:
 
 Open MasonCompass → Create or Update Profile → View Recommendations → Search and Filter Opportunities → View Opportunity Details → Check Eligibility → View Pathway → Save Opportunities → Track Deadlines
 
+Task Responsibility: Sadia Mou
+
 ## Sprint 1: Story Boards
 
 Refining the Opportunity Discovery Feature:
