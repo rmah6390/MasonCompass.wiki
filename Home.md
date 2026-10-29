@@ -47,6 +47,9 @@ Internship Discovery Story Board
 Student Profile Creation and Updates:
 [Student Profile](https://www.figma.com/make/FkfLsNtpjL8LSIIKSAVXTo/MasonCompass-Profile-Storyboard?code-node-id=0-6&p=f&t=6AzLzaG5wl1XGAS6-0&fullscreen=1)
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6ea75ce4-a493-4f70-9731-7563d25b0280" />
+
+
 
 ## Project Management
 
