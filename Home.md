@@ -19,6 +19,7 @@ The use-case diagram illustrates how different users interact with MasonCompass.
 The diagram also includes the Opportunity Provider and System Administrator as supporting actors responsible for managing opportunity information, subject to the team's agreed system scope.
 
 The diagram shows the main interactions between these actors and the MasonCompass system.
+
 Use Case Diagram: 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/9524aadc-8545-4e4e-a188-3ba2a4f5e26d" />
 
