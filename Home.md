@@ -65,8 +65,6 @@ Research Opportunity Discovery:
 Consolidated Story Board:
 [Story Board](https://canva.link/xz035sxltb76t8z)
 
-![test](<img width="2000" height="1600" alt="Mason Compass_ Consolidated Story Board" src="https://github.com/user-attachments/assets/a262c56f-9bba-4a9b-bb0f-1a8b9607ad11" />
-)
 ## Project Management
 
 [View MasonCompass Scrum Development Project](https://github.com/users/rmah6390/projects/4/views/4)
