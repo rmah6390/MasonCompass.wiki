@@ -67,6 +67,13 @@ Consolidated Story Board:
 
 ## Challenges
 
+**Refining Requirments**
+
+**Time Management and Communication**
+
+**Security**
+
+
 ## Project Management
 
 [View MasonCompass Scrum Development Project](https://github.com/users/rmah6390/projects/4/views/4)
