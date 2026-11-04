@@ -67,7 +67,9 @@ Consolidated Story Board:
 
 ## Challenges
 
-**Refining Requirments**
+**Refining Requirements**
+As this is a self-designed system 
+**Complexity**
 
 **Time Management and Communication**
 
