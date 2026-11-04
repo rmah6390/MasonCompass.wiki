@@ -65,6 +65,8 @@ Research Opportunity Discovery:
 Consolidated Story Board:
 [Story Board](https://www.figma.com/design/60JUgbnONd0KDSPOPXR3rW/Untitled?node-id=0-1&t=95s3o4kDhBqdNMwP-1)
 
+## Challenges
+
 ## Project Management
 
 [View MasonCompass Scrum Development Project](https://github.com/users/rmah6390/projects/4/views/4)
