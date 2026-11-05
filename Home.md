@@ -116,6 +116,7 @@ For Sprint 1, our team developed a working frontend MVP of MasonCompass using Re
 - **OpportunityDetails.jsx:** Contains the original opportunity details interface. The integrated application also renders selected opportunity details through App.jsx.
 - **App.css and component CSS files:** Define the shared styling and individual page layouts.
 
+
 **Implemented Functionality:**
 
 Students can navigate between Home, Recommendations, Discover, Saved, and Profile. They can create and edit a profile, browse sample opportunities, filter results, view opportunity details, and save or remove opportunities.
