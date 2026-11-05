@@ -43,6 +43,17 @@ Open MasonCompass → Create or Update Profile → View Recommendations → Sear
 
 Task Responsibility: Sadia Mou
 
+
+## Revised Use Case Diagram – Sprint 1
+I updated the use case diagram to show the main features of MasonCompass, including student profile creation and updates, opportunity discovery, searching and filtering, and personalized recommendations.
+
+The revised diagram shows how users interact with the system and how the features connect. For Sprint 1, our team focused on building the user interfaces and navigation. Database integration and full backend functionality will be addressed in later sprints.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d2a73366-337b-4f71-92a9-2d245497ce9d" />
+
+
+
+
 ## Sprint 1: Story Boards
 
 Refining the Opportunity Discovery Feature:
