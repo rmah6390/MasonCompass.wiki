@@ -52,15 +52,17 @@ The revised diagram shows how users interact with the system and how the feature
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d2a73366-337b-4f71-92a9-2d245497ce9d" />
 
 
+
 ### Related GitHub Issues
 
 The revised Sprint 1 use cases correspond to the following development issues:
 
-- [[#9 – Create Student Profile Form](https://github.com/rmah6390/MasonCompass/issues/9)](https://github.com/rmah6390/MasonCompass/issues/9)
-- [[#12 – Display Personalized Recommendations](https://github.com/rmah6390/MasonCompass/issues/12)](https://github.com/rmah6390/MasonCompass/issues/12)
-- [[#23 – Search Opportunities by Keyword](https://github.com/rmah6390/MasonCompass/issues/23)](https://github.com/rmah6390/MasonCompass/issues/23)
-- [[#24 – Filter Opportunities by Category and Major](https://github.com/rmah6390/MasonCompass/issues/24)](https://github.com/rmah6390/MasonCompass/issues/24)
-- [[#25 – View Opportunity Details and Deadlines](https://github.com/rmah6390/MasonCompass/issues/25)](https://github.com/rmah6390/MasonCompass/issues/25)
+- [#9 – Create Student Profile Form](https://github.com/rmah6390/MasonCompass/issues/9)
+- [#12 – Display Personalized Recommendations](https://github.com/rmah6390/MasonCompass/issues/12)
+- [#23 – Search Opportunities by Keyword](https://github.com/rmah6390/MasonCompass/issues/23)
+- [#24 – Filter Opportunities by Category and Major](https://github.com/rmah6390/MasonCompass/issues/24)
+- [#25 – View Opportunity Details and Deadlines](https://github.com/rmah6390/MasonCompass/issues/25)
+
 
 
 
