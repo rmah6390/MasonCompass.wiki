@@ -15,7 +15,7 @@ MasonCompass is a proposed student resource and opportunity discovery platform d
 
 ## System Overview and Architecture
 
-MasonCompass uses a proposed three-tier architecture consisting of a React/TypeScript frontend, Python/FastAPI backend, and PostgreSQL database.
+MasonCompass currently implements a React/JavaScript frontend for the Sprint 1 MVP. The proposed full system architecture includes a Python/FastAPI backend and PostgreSQL database, which are planned for later development.
 
 For the complete architecture diagram, component descriptions, and system workflow, see the [System Overview and Architecture](System-Overview-and-Architecture) page.
   
@@ -50,6 +50,17 @@ I updated the use case diagram to show the main features of MasonCompass, includ
 The revised diagram shows how users interact with the system and how the features connect. For Sprint 1, our team focused on building the user interfaces and navigation. Database integration and full backend functionality will be addressed in later sprints.
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d2a73366-337b-4f71-92a9-2d245497ce9d" />
+
+
+### Related GitHub Issues
+
+The revised Sprint 1 use cases correspond to the following development issues:
+
+- [[#9 – Create Student Profile Form](https://github.com/rmah6390/MasonCompass/issues/9)](https://github.com/rmah6390/MasonCompass/issues/9)
+- [[#12 – Display Personalized Recommendations](https://github.com/rmah6390/MasonCompass/issues/12)](https://github.com/rmah6390/MasonCompass/issues/12)
+- [[#23 – Search Opportunities by Keyword](https://github.com/rmah6390/MasonCompass/issues/23)](https://github.com/rmah6390/MasonCompass/issues/23)
+- [[#24 – Filter Opportunities by Category and Major](https://github.com/rmah6390/MasonCompass/issues/24)](https://github.com/rmah6390/MasonCompass/issues/24)
+- [[#25 – View Opportunity Details and Deadlines](https://github.com/rmah6390/MasonCompass/issues/25)](https://github.com/rmah6390/MasonCompass/issues/25)
 
 
 
@@ -89,6 +100,30 @@ Us as full time students are balancing a large number of responsibilities and ot
 
 **Security**
 This system will take in a large amount of personal data. Not only student profiles, emails, phones and other identifiable information. Protecting data will be a high priority and imperative if we want students to use the system comfortably.
+
+
+## Sprint 1 Implementation Summary
+
+For Sprint 1, our team developed a working frontend MVP of MasonCompass using React, JavaScript (JSX), CSS, and Vite. The application integrates our individual interfaces into one system with functional navigation and user interactions.
+
+**Main Source Files:**
+
+- **App.jsx:** Connects the application's main pages using React Router and manages navigation, selected opportunities, and saved opportunity state.
+- **StudentProfile.jsx:** Implements the student profile form, allowing users to enter, save, and edit their academic information and preferences.
+- **PersonalizedRecommendations.jsx:** Displays sample opportunity recommendations with fit explanations and navigation to opportunity details.
+- **TajOpportunityDiscovery.jsx:** Implements the opportunity discovery interface with categories, searching, filtering, and opportunity selection.
+- **OpportunityCard.jsx and OpportunityFilters.jsx:** Provide reusable opportunity display and filtering components.
+- **OpportunityDetails.jsx:** Contains the original opportunity details interface. The integrated application also renders selected opportunity details through App.jsx.
+- **App.css and component CSS files:** Define the shared styling and individual page layouts.
+
+**Implemented Functionality:**
+
+Students can navigate between Home, Recommendations, Discover, Saved, and Profile. They can create and edit a profile, browse sample opportunities, filter results, view opportunity details, and save or remove opportunities.
+
+The team tested the integrated frontend locally and confirmed that the application runs successfully and completes a production build.
+
+The current MVP uses sample opportunity data and frontend state. Database persistence, authentication integration, and automated recommendation algorithms are not implemented in this sprint and remain part of future development.
+
 
 
 ## Project Management
