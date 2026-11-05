@@ -68,12 +68,16 @@ Consolidated Story Board:
 ## Challenges
 
 **Refining Requirements**
-As this is a self-designed system 
+As this is a self-designed system, we are constantly refining the features to best serve the student body of George Mason. We will continue to identify what is important to students and their need as we develop.
+
 **Complexity**
+This is a system that at its core is combining many different systems into one as well as take in lots of data and info. because of this, while the UI will be easy, the back end will be highly convoluted. 
 
 **Time Management and Communication**
+Us as full time students are balancing a large number of responsibilities and other projects. Because if this time management will be crucial to our success and meeting deadlines. Communication and sprints will allow us to manage these conflicts and allow us the flexibility to complete all responsibilities.
 
 **Security**
+This system will take in a large amount of personal data. Not only student profiles, emails, phones and other identifiable information. Protecting data will be a high priority and imperative if we want students to use the system comfortably.
 
 
 ## Project Management
