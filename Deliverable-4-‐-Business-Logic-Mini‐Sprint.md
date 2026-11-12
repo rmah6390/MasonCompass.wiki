@@ -10,13 +10,22 @@ George Mason University
 
 ## 1. Change Log
 
-### Personalized Recommendations
+### Personalized Recommendations 
 
 During Sprint 1, the Personalized Recommendations feature used hardcoded student information and sample opportunities.
 
 For Deliverable 4, we identified the need to separate the UI, business logic, and persistence layers. The feature was updated to retrieve student profiles and opportunities from a database and generate recommendations through a dedicated service.
 
 The original user-facing requirements and interface remained unchanged. The main changes were to the software architecture and implementation.
+
+
+### Student Profile
+
+During Sprint 1, the Student Profile stored information temporarily. The information was lost when the page was refreshed.
+
+During Deliverable 4, I identified the need to save student information in a database. I connected the existing profile page to the backend and added business logic to check and save student information.
+
+The original design and user requirements stayed the same. The main change was making the profile functional and allowing recommendations to update based on saved information.
 
 *Add Your Sections Here*
 
@@ -39,6 +48,8 @@ The following technologies and design patterns were used to refine the MasonComp
 | Repository Pattern | Separates database operations from business logic. |
 | Git and GitHub | Version control, team collaboration, documentation, and code review. |
 | Mermaid | Used to create and document software design diagrams. |
+| Python unittest | Used to test the student profile and recommendation business logic. |
+| Uvicorn | Used to run the Python backend locally. |
 
 ## 3. Contributions and Design Decisions
 
@@ -71,6 +82,31 @@ I separated the business logic into a RecommendationService and used repositorie
 - `frontend/src/App.jsx`
 - `frontend/src/components/PersonalizedRecommendations.jsx`
 
+### Ridha Mahmood - Student Profile
+
+For Deliverable 4, I connected the existing Student Profile page to the backend and database. I added functionality to retrieve, edit, validate, and save student information.
+
+I created ProfileService to handle business logic and extended ProfileRepository to save information to the database. I kept the original interface and separated the UI, business logic, and persistence layers.
+
+I also integrated Sanaa’s code and tested both features together. All six unit tests passed, and recommendations changed when the student profile was updated.
+
+Design Diagrams:
+
+* Conceptual Class Diagram
+* Detailed Class Diagram
+* Sequence Diagram
+* Layered Architecture Diagram
+
+Design Documentation: [Ridha-StudentProfile-Diagrams.md](https://github.com/rmah6390/MasonCompass/blob/deliverable-4/docs/Ridha-StudentProfile-Diagrams.md)
+
+Source Code:
+
+* frontend/src/components/StudentProfile.jsx
+* frontend/src/api.js
+* backend/main.py
+* backend/services.py
+* backend/repositories.py
+* backend/test_services.py
 
 ## 4. Software Reuse
 
@@ -87,3 +123,14 @@ I used FastAPI and SQLAlchemy for API communication and database access.
 - [FastAPI](https://fastapi.tiangolo.com/)
 - [SQLAlchemy](https://docs.sqlalchemy.org/)
 
+### Student Profile - Ridha Mahmood
+
+I reused the existing Student Profile interface and CSS created by Sadia Mou during Sprint 1. I also reused the shared backend and database setup created by Sanaa Karkera.
+
+Reusing this code saved time and allowed me to focus on adding business logic and database functionality without changing the original design.
+
+I used FastAPI and SQLAlchemy to connect the frontend to the backend and save student information.
+
+**References:**
+* [FastAPI](https://fastapi.tiangolo.com/)
+* [SQLAlchemy](https://www.sqlalchemy.org/)
