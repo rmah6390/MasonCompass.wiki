@@ -18,11 +18,27 @@ For Deliverable 4, we identified the need to separate the UI, business logic, an
 
 The original user-facing requirements and interface remained unchanged. The main changes were to the software architecture and implementation.
 
----
+*Add Your Sections Here*
 
 ## 2. Technology Used
 
----
+
+The following technologies and design patterns were used to refine the MasonCompass MVP for Deliverable 4:
+
+| Technology / Pattern | Purpose |
+|---|---|
+| React | Frontend framework used to build the existing user interface and display dynamic data. |
+| JavaScript | Handles frontend functionality and communication with the backend. |
+| Vite | Development server and build tool for the React application. |
+| Python | Programming language used to implement backend functionality and business logic. |
+| FastAPI | Backend framework used to provide API endpoints and connect the frontend with the application layer. |
+| SQLAlchemy | Handles database access and object-relational mapping. |
+| SQLite | Local database used to store student profiles and opportunities during development. |
+| REST API | Enables communication between the frontend and backend using HTTP and JSON. |
+| Layered Architecture | Separates the user interface, application logic, and persistence responsibilities. |
+| Repository Pattern | Separates database operations from business logic. |
+| Git and GitHub | Version control, team collaboration, documentation, and code review. |
+| Mermaid | Used to create and document software design diagrams. |
 
 ## 3. Contributions and Design Decisions
 
