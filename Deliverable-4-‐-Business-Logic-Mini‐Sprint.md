@@ -240,6 +240,59 @@ Used FastAPI and SQLAlchemy like my peers to integrate all levels.
 - [FastAPI](https://fastapi.tiangolo.com/)
 - [SQLAlchemy](https://docs.sqlalchemy.org/)
 
+
+### Change Log — Sadia Mou
+Opportunity Search & Filtering
+
+* Added search and filtering business logic using SearchFilterService.
+* Added a FastAPI endpoint for searching opportunities.
+* Prepared frontend integration to display opportunities based on selected filters.
+* Added support for keyword, category, major, and location filtering.
+* Prepared unit tests for the search and filtering functionality.
+* Added four design diagrams describing the feature’s structure and behavior.
+
+Contributions and Design Decisions
+
+For Deliverable 4, my assigned feature was Opportunity Search & Filtering. I worked on connecting the frontend search interface with the backend so students can find opportunities based on their interests.
+
+I used a separate SearchFilterService class to handle the filtering logic instead of placing everything inside the API endpoint. I chose this approach because it keeps the code organized and makes it easier to test.
+
+I also designed the feature to use the existing database repository rather than creating another way to access the data.
+
+Software Reuse
+
+I reused several existing parts of the MasonCompass project, including:
+
+* The OpportunityFilters React component for the search interface.
+* The OpportunityRepository class for retrieving database records.
+* The existing FastAPI backend structure.
+* The existing SQLAlchemy database models.
+* The team’s frontend styling and navigation structure.
+
+Reusing these components helped keep my feature consistent with the rest of the application and avoided unnecessary duplicate code.
+
+Design Diagrams
+
+My four diagrams are included in the following file:
+
+Search & Filtering Design Diagrams
+
+The file includes:
+
+1. Conceptual Class Diagram
+2. Detailed Class Diagram
+3. Sequence Diagram
+4. Layered Architecture Diagram
+
+Peer Review
+
+Reviewer: completed
+
+Review status: completed 
+Approval: Received by Taj
+
+
+
 ### Saved Opportunities - Taj Dhaliwal
 
 I reused the existing MasonCompass FastAPI backend, SQLAlchemy database configuration, and database session management rather than creating a separate backend system.
