@@ -73,7 +73,7 @@ The table below documents the distribution of work for Deliverable 4, including 
 | Shared Backend / FastAPI Setup | Sanaa Karkera, Ridha Mahmood | 50/50|
 | Shared Database Infrastructure | Sanaa Karkera, Ridha Mahmood | 50/50 |
 | Frontend Integration | Sanaa Karkera, Ridha Mahmood | 40/60 |
-| Internship Discovery | Assigned team member(s) | 100% |
+| Internship Discovery | Trey Irizarry | 100% |
 | Research Discovery | Assigned team member(s) | TBD |
 | Scholarship Discovery | Assigned team member(s) | TBD |
 
@@ -137,6 +137,31 @@ Source Code:
 
 I was responsible for updating the internship discovery portion of our system. Updated this portion from just a frontend UI layer to now implementing a Business logic and Persistence layer. It now has a working backend integrated into the frontend.
 
+Backend logic is separated into a OppertunityService and OppertunityRepository to handle the business logic. Database model also allows info to be stored.
+
+Design Diagrams:
+
+*Conceptual Class Diagram
+
+*Detailed Class Diagram
+
+*Sequence Diagram
+
+*Layered Architecture Diagram
+
+Source Code:
+
+*frontend/src/services/opportunityService.js
+*backend/app/database.py 
+*backend/app/models.py 
+*backend/app/repository.py
+*backend/app/service.py 
+*backend/app/main.py 
+
+modified:
+
+*frontend/src/components/OpportunityDetails.jsx
+*frontend/src/App.jsx
 
 
 ## 4. Software Reuse
