@@ -158,17 +158,17 @@ Design Diagrams:
 
 Source Code:
 
-*frontend/src/services/opportunityService.js
-*backend/app/database.py 
-*backend/app/models.py 
-*backend/app/repository.py
-*backend/app/service.py 
-*backend/app/main.py 
+* frontend/src/services/opportunityService.js
+* backend/app/database.py 
+* backend/app/models.py 
+* backend/app/repository.py
+* backend/app/service.py 
+* backend/app/main.py 
 
 modified:
 
-*frontend/src/components/OpportunityDetails.jsx
-*frontend/src/App.jsx
+* frontend/src/components/OpportunityDetails.jsx
+* frontend/src/App.jsx
 
 ### Taj Dhaliwal - Saved Opportunities
 
