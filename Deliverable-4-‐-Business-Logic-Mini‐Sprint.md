@@ -27,6 +27,14 @@ During Deliverable 4, I identified the need to save student information in a dat
 
 The original design and user requirements stayed the same. The main change was making the profile functional and allowing recommendations to update based on saved information.
 
+### Oppertunity Discovery
+
+After sprint one, the oppertunites were hardcoded. It was all strictly front end as well, not Bussniess logic or peristance layers.
+
+After deliverable 4, the opportunities are now dynamically loaded. Business logic and persistence layer now implemented. Added loading and error handling. Back end repository and database now exists.
+
+Original UI interface remains, only architecture and implementation has been updated.
+
 *Add Your Sections Here*
 
 ## 2. Technology Used
