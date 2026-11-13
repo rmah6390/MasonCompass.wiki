@@ -74,7 +74,7 @@ The table below documents the distribution of work for Deliverable 4, including 
 | Shared Database Infrastructure | Sanaa Karkera, Ridha Mahmood | 50/50 |
 | Frontend Integration | Sanaa Karkera, Ridha Mahmood | 40/60 |
 | Internship Discovery – Opportunity Details | Trey Irizarry | 100% |
-| Opportunity Search and Filtering | Sadia Moi | 100% |
+| Opportunity Search and Filtering | Sadia Mou | 100% |
 | Saved Opportunities | Taj Dhaliwal | 100% |
 
 
