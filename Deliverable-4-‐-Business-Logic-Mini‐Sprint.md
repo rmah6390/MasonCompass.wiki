@@ -35,7 +35,15 @@ After deliverable 4, the opportunities are now dynamically loaded. Business logi
 
 Original UI interface remains, only architecture and implementation has been updated.
 
-*Add Your Sections Here*
+### Saved Opportunities
+
+During Sprint 1, the Saved Opportunities feature used temporary React state to track bookmarked opportunities. Bookmarks were not stored in the database, so they could be lost when the application refreshed.
+
+For Deliverable 4, I implemented the Saved Opportunities backend using a dedicated business logic and persistence layer. I added a SQLAlchemy database model, repository operations, and service methods for saving, retrieving, and removing bookmarked opportunities.
+
+I also added three FastAPI endpoints to expose this functionality. The service validates opportunity IDs, checks for duplicate bookmarks, and associates saved opportunities with the demonstration student.
+
+The original frontend interface remains unchanged. Frontend integration and runtime testing are still pending.
 
 ## 2. Technology Used
 
@@ -162,7 +170,38 @@ modified:
 *frontend/src/components/OpportunityDetails.jsx
 *frontend/src/App.jsx
 
+### Taj Dhaliwal - Saved Opportunities
 
+For Deliverable 4, I implemented the Saved Opportunities backend to support persistent student bookmarks.
+
+I added a `SavedOpportunity` database model and a `SavedOpportunityRepository` to handle database operations. I also implemented `SavedOpportunityService` to validate opportunities, prevent duplicate saves, retrieve saved opportunities, and remove bookmarks.
+
+The feature exposes three FastAPI endpoints: `GET /api/saved`, `POST /api/saved/{opportunity_id}`, and `DELETE /api/saved/{opportunity_id}`.
+
+**Design Decisions:**
+
+- Separated business logic from database access using the repository pattern.
+- Reused the existing opportunity repository to validate and retrieve opportunities.
+- Used the existing `demo-student` identifier for consistency with the MVP.
+- Preserved the existing frontend interface for integration.
+
+**Design Diagrams:**
+
+- Conceptual Class Diagram
+- Detailed Class Diagram
+- Sequence Diagram
+- Layered Architecture Diagram
+
+**Design Documentation:** `docs/Taj-SavedOpportunities-Diagrams.md` (pending upload)
+
+**Source Code:**
+
+- `backend/database.py`
+- `backend/repositories.py`
+- `backend/services.py`
+- `backend/main.py`
+
+**Integration Status:** Backend files sent to Ridha. Frontend integration, runtime testing, and peer review have not yet been confirmed.
 ## 4. Software Reuse
 
 
@@ -199,3 +238,18 @@ Used FastAPI and SQLAlchemy like my peers to integrate all levels.
 **References:**
 - [FastAPI](https://fastapi.tiangolo.com/)
 - [SQLAlchemy](https://docs.sqlalchemy.org/)
+
+### Saved Opportunities - Taj Dhaliwal
+
+I reused the existing MasonCompass FastAPI backend, SQLAlchemy database configuration, and database session management rather than creating a separate backend system.
+
+I also reused the existing `OpportunityRepository` to retrieve opportunity information and verify that opportunities exist before they are saved.
+
+The Saved Opportunities implementation follows the same service and repository architecture used by the Personalized Recommendations and Student Profile features.
+
+This reduced duplicated code, maintained consistency across the application, and made the new functionality easier to integrate with the existing frontend.
+
+**References:**
+- [FastAPI](https://fastapi.tiangolo.com/)
+- [SQLAlchemy](https://docs.sqlalchemy.org/)
+- [React](https://react.dev/)
