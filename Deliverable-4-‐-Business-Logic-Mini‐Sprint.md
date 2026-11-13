@@ -62,6 +62,23 @@ The following technologies and design patterns were used to refine the MasonComp
 ## 3. Contributions and Design Decisions
 
 
+### Shared Component Contributions
+
+The table below documents the distribution of work for Deliverable 4, including individual features and shared components. For components that multiple team members contributed to, the percentage represents each member's contribution to that specific component.
+
+| Component | Team Member(s) | Contribution |
+|---|---|---|
+| Personalized Recommendations | Sanaa Karkera | 100% |
+| Student Profile | Ridha Mahmood | 100% |
+| Shared Backend / FastAPI Setup | Sanaa Karkera, Ridha Mahmood | TBD |
+| Shared Database Infrastructure | Sanaa Karkera, Ridha Mahmood | TBD |
+| Frontend Integration (`App.jsx`) | All contributing team members | TBD |
+| Internship Discovery | Assigned team member(s) | TBD |
+| Research Discovery | Assigned team member(s) | TBD |
+| Scholarship Discovery | Assigned team member(s) | TBD |
+
+
+
 ### Sanaa Karkera - Personalized Recommendations
 
 For Deliverable 4, I refined the Personalized Recommendations feature from our Sprint 1 MVP to follow a three-layer architecture. I kept the existing React interface and connected it to a FastAPI backend that retrieves student profiles and opportunities from a database.
