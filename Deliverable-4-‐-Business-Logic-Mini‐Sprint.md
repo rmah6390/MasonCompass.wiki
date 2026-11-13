@@ -70,8 +70,8 @@ The table below documents the distribution of work for Deliverable 4, including 
 |---|---|---|
 | Personalized Recommendations | Sanaa Karkera | 100% |
 | Student Profile | Ridha Mahmood | 100% |
-| Shared Backend / FastAPI Setup | Sanaa Karkera, Ridha Mahmood | TBD |
-| Shared Database Infrastructure | Sanaa Karkera, Ridha Mahmood | TBD |
+| Shared Backend / FastAPI Setup | Sanaa Karkera, Ridha Mahmood | 50/50|
+| Shared Database Infrastructure | Sanaa Karkera, Ridha Mahmood | 50/50 |
 | Frontend Integration (`App.jsx`) | All contributing team members | TBD |
 | Internship Discovery | Assigned team member(s) | TBD |
 | Research Discovery | Assigned team member(s) | TBD |
