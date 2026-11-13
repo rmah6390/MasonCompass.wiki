@@ -259,7 +259,7 @@ I used a separate SearchFilterService class to handle the filtering logic instea
 
 I also designed the feature to use the existing database repository rather than creating another way to access the data.
 
-Software Reuse
+Software Reuse:
 
 I reused several existing parts of the MasonCompass project, including:
 
@@ -289,7 +289,7 @@ Peer Review
 Reviewer: completed
 
 Review status: completed 
-Approval: Received by Taj
+Approval: Received by Trey
 
 
 
