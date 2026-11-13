@@ -73,10 +73,9 @@ The table below documents the distribution of work for Deliverable 4, including 
 | Shared Backend / FastAPI Setup | Sanaa Karkera, Ridha Mahmood | 50/50|
 | Shared Database Infrastructure | Sanaa Karkera, Ridha Mahmood | 50/50 |
 | Frontend Integration | Sanaa Karkera, Ridha Mahmood | 40/60 |
-| Internship Discovery | Trey Irizarry | 100% |
-| Research Discovery | Assigned team member(s) | TBD |
-| Scholarship Discovery | Assigned team member(s) | TBD |
-
+| Internship Discovery – Opportunity Details | Trey Irizarry | 100% |
+| Opportunity Search and Filtering | Sadia Moi | 100% |
+| Saved Opportunities | Taj Dhaliwal | 100% |
 
 
 ### Sanaa Karkera - Personalized Recommendations
