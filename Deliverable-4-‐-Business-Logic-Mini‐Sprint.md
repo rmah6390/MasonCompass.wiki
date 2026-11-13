@@ -146,7 +146,7 @@ I was responsible for updating the internship discovery portion of our system. U
 
 Backend logic is separated into a OppertunityService and OppertunityRepository to handle the business logic. Database model also allows info to be stored.
 
-Design Diagrams: docs/Trey Irizarry - Internship Discoverty Oppertunity
+Design Diagrams: `docs/Trey Irizarry - Internship Discovery Opportunity.md`
 
 *Conceptual Class Diagram
 
