@@ -190,3 +190,13 @@ I used FastAPI and SQLAlchemy to connect the frontend to the backend and save st
 **References:**
 * [FastAPI](https://fastapi.tiangolo.com/)
 * [SQLAlchemy](https://www.sqlalchemy.org/)
+
+### Internship Opportunity Discovery - Trey Irizarry
+
+Reused the existing react structure from the last deliverable, using the same UI, just with different implementation.
+
+Used FastAPI and SQLAlchemy like my peers to integrate all levels. 
+
+**References:**
+- [FastAPI](https://fastapi.tiangolo.com/)
+- [SQLAlchemy](https://docs.sqlalchemy.org/)
