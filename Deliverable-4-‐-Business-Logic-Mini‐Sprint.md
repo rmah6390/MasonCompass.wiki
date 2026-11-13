@@ -73,7 +73,7 @@ The table below documents the distribution of work for Deliverable 4, including 
 | Shared Backend / FastAPI Setup | Sanaa Karkera, Ridha Mahmood | 50/50|
 | Shared Database Infrastructure | Sanaa Karkera, Ridha Mahmood | 50/50 |
 | Frontend Integration | Sanaa Karkera, Ridha Mahmood | 40/60 |
-| Internship Discovery | Assigned team member(s) | TBD |
+| Internship Discovery | Assigned team member(s) | 100% |
 | Research Discovery | Assigned team member(s) | TBD |
 | Scholarship Discovery | Assigned team member(s) | TBD |
 
@@ -132,6 +132,12 @@ Source Code:
 * backend/services.py
 * backend/repositories.py
 * backend/test_services.py
+
+### Trey Irizarry - Internship Opportunity Discovery 
+
+I was responsible for updating the internship discovery portion of our system. Updated this portion from just a frontend UI layer to now implementing a Business logic and Persistence layer. It now has a working backend integrated into the frontend.
+
+
 
 ## 4. Software Reuse
 
