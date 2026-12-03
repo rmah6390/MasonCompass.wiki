@@ -181,13 +181,12 @@ Based on the team's report of the meeting, the discussion focused on reviewing t
 
 The GTA initially reported difficulty finding the Software Reuse documentation.
 
-Trey directed the GTA to the Deliverable 4 materials containing the information. According to Trey, the GTA subsequently updated the grade.
+A team member directed the GTA to the Deliverable 4 materials containing the information. According to student, the GTA subsequently updated the grade.
 
-The team later confirmed that Deliverable 4 received 100/100 on Gradescope.
 
 ### Final Feature Discussion
 
-Trey reported that he did not recall a specific agreement being finalized for an additional Deliverable 5 feature during the meeting.
+ We did not recall a specific agreement being finalized for an additional Deliverable 5 feature during the meeting.
 
 The team subsequently requested clarification about the final feature expectations, including the Patriot AI requirement mentioned in the written instructions.
 
