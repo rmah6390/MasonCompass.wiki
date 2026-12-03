@@ -82,7 +82,7 @@ The recommendation service compares student profile information with available o
 
 **Design documentation:** [Sanaa's Four Personalized Recommendations Diagrams](https://github.com/rmah6390/MasonCompass/blob/deliverable-4/docs/Sanaa-PersonalizedRecommendations-Diagrams.md)
 
-**Peer review:** Reviewed and approved by Ridha Mahmood. The location of the approval record should be confirmed.
+**Peer review:** Reviewed and approved by Ridha Mahmood on November 12, 2026. Approval is documented in [[GitHub Issue #8](https://github.com/rmah6390/MasonCompass/issues/8#issuecomment-6842253897)]
 
 ### Sadia Rahman Mou — Opportunity Search and Filtering
 
@@ -102,7 +102,7 @@ Saved opportunities are stored in the database, allowing them to remain availabl
 
 **Design documentation:** [Taj's Four Saved Opportunities Diagrams](https://github.com/rmah6390/MasonCompass/blob/deliverable-4/docs/Taj-SavedOpportunities-Diagrams.md)
 
-**Peer review:** Pending confirmation.
+Peer review: Completed. Reviewed and approved by Trey Irizarry
 
 ### Trey Irizarry — Opportunity Details
 
@@ -112,7 +112,7 @@ The feature retrieves opportunity information through the backend rather than re
 
 **Design documentation:** [Trey's Four Opportunity Details Diagrams](https://github.com/rmah6390/MasonCompass/blob/deliverable-4/docs/Trey-InternshipDiscovery-Diagrams.md)
 
-**Peer review:** Pending confirmation.
+Peer review: Completed. Reviewed and approved by Taj Dhaliwal.
 
 ### Design Decisions
 
