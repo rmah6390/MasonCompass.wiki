@@ -346,6 +346,21 @@ The opportunity discovery interface organizes available opportunities into cards
 
 The Saved Opportunities page provides a central location for bookmarked opportunities. Students can return to opportunities they are interested in without having to repeat their previous searches.
 
+**Screenshot 4 - Patriot AI Integration**
+<img width="1016" height="616" alt="Screenshot 2026-12-03 125203" src="https://github.com/user-attachments/assets/b9352920-79b4-4a28-9736-5904b1d34401" />
+
+The Ask Patriot AI button is placed directly on each recommendation card. Students can access additional assistance without leaving the recommendations page or navigating to a separate chatbot.
+
+**Screenshot 5 - Patriot AI Assistance Interface**
+<img width="1138" height="792" alt="Screenshot 2026-12-03 125207" src="https://github.com/user-attachments/assets/0e5318d0-43cb-49da-9d91-419b92d893c5" />
+
+The Patriot AI pop-up uses progressive disclosure by displaying additional information only when requested. The three predefined questions make it easier for students to understand what assistance is available without having to write their own prompts.
+
+**Screenshot 6 - Contextual Patriot AI Response**
+<img width="2100" height="1132" alt="Screenshot 2026-12-03 125218" src="https://github.com/user-attachments/assets/70b47716-866d-4dd2-88b6-b653ee6288fe" />
+
+Patriot AI uses the student's saved profile and selected opportunity to provide a contextual response. In this example, the response identifies matching skills and interests while highlighting PyTorch as a skill the student could develop. This provides a complementary view of the existing recommendation without replacing the original recommendation logic.
+
 ### Design Problem Example 1 — Inconsistent Interface Layouts
 
 During our UX evaluation, we noticed differences between the Discover page and the Opportunity Details page.
