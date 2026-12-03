@@ -82,7 +82,7 @@ The recommendation service compares student profile information with available o
 
 **Design documentation:** [Sanaa's Four Personalized Recommendations Diagrams](https://github.com/rmah6390/MasonCompass/blob/deliverable-4/docs/Sanaa-PersonalizedRecommendations-Diagrams.md)
 
-**Peer review:** Reviewed and approved by Ridha Mahmood on November 12, 2026. Approval is documented in [[GitHub Issue #8](https://github.com/rmah6390/MasonCompass/issues/8#issuecomment-6842253897)]
+**Peer review:** Reviewed and approved by Ridha Mahmood on November 12, 2026. Approval is documented in GitHub Issue #8.
 
 ### Sadia Rahman Mou — Opportunity Search and Filtering
 
