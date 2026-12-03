@@ -184,7 +184,7 @@ The feature exposes three FastAPI endpoints: `GET /api/saved`, `POST /api/saved/
 - Sequence Diagram
 - Layered Architecture Diagram
 
-**Design Documentation:** `docs/Taj-SavedOpportunities-Diagrams.md` (pending upload)
+**Design Documentation:** [Diagrams:](https://github.com/rmah6390/MasonCompass/blob/deliverable-4/docs/Taj-SavedOpportunities-Diagrams.md)
 
 **Source Code:**
 
