@@ -148,15 +148,6 @@ Backend logic is separated into a OppertunityService and OppertunityRepository t
 
 Design Diagrams: [Diagrams](https://github.com/rmah6390/MasonCompass/blob/deliverable-4/docs/Trey-InternshipDiscovery-Diagrams.md)
 
-* Conceptual Class Diagram:[Click here](https://github.com/user-attachments/assets/6a592e68-a0b2-4665-887e-209a98ffbf64)
-
-* Detailed Class Diagram: [Click here](https://github.com/user-attachments/assets/eb890272-b180-4c59-a0c4-4124bfdc4984)
-
-* Sequence Diagram: [Click here](https://github.com/user-attachments/assets/869695a5-90d7-4abc-ae6e-eebbdd49d8db)
-
-* Layered Architecture Diagram: [Click here](https://github.com/user-attachments/assets/d010b467-f74c-4574-a0d6-c104a9a0a8ef)
-
-
 Source Code:
 
 * frontend/src/services/opportunityService.js
