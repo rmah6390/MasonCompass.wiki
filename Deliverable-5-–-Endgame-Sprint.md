@@ -259,6 +259,8 @@ Although both pages work, these differences make the transition between searchin
 
 <img width="1115" height="880" alt="Screenshot 2026-12-02 at 11 52 48 PM" src="https://github.com/user-attachments/assets/80fa8e7f-d5b1-4453-abd8-0053646d273f" />
 
+<img width="1582" height="642" alt="Screenshot 2026-12-02 at 11 54 56 PM" src="https://github.com/user-attachments/assets/883dbccc-296a-4c7f-8935-fb6dc005ad46" />
+
 
 ### Design Problem Example 2 — Search Results Wording
 
