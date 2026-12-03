@@ -145,8 +145,8 @@ Source Code:
 I was responsible for updating the internship discovery portion of our system. Updated this portion from just a frontend UI layer to now implementing a Business logic and Persistence layer. It now has a working backend integrated into the frontend.
 
 Backend logic is separated into a OppertunityService and OppertunityRepository to handle the business logic. Database model also allows info to be stored.
-'docs/Trey-InternshipDiscovery-Diagrams.md'
-Design Diagrams: [Diagrams](https://github.com/rmah6390/MasonCompass/blob/deliverable-4/docs/Trey%20Irizarry%20-%20Internship%20Discoverty%20Oppertunity)
+
+Design Diagrams: [Diagrams](https://github.com/rmah6390/MasonCompass/blob/deliverable-4/docs/Trey-InternshipDiscovery-Diagrams.md)
 
 * Conceptual Class Diagram:[Click here](https://github.com/user-attachments/assets/6a592e68-a0b2-4665-887e-209a98ffbf64)
 
