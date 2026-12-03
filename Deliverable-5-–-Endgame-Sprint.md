@@ -224,49 +224,58 @@ During Deliverable 4, 25 backend unit tests passed, and the frontend production 
 
 ### Product Screenshots
 
-The final Wiki should include at least three screenshots from the actual working application.
-
 **Screenshot 1 — Student Profile**
 
-[INSERT ACTUAL STUDENT PROFILE SCREENSHOT]
+<img width="798" height="879" alt="Screenshot 2026-12-02 at 11 50 42 PM" src="https://github.com/user-attachments/assets/7259be8e-73b3-4060-a679-b1b90cfc54c5" />
 
 Show the profile editing interface and explain how student information is saved.
 
 **Screenshot 2 — Opportunity Discovery and Recommendations**
 
-[INSERT ACTUAL DISCOVER OR RECOMMENDATIONS SCREENSHOT]
+<img width="1119" height="805" alt="Screenshot 2026-12-02 at 11 51 34 PM" src="https://github.com/user-attachments/assets/09023bf6-999c-42b7-b498-d0735df9bb3b" />
+
 
 Show available opportunities, search filters, or personalized recommendation results.
 
 **Screenshot 3 — Saved Opportunities**
 
-[INSERT ACTUAL SAVED OPPORTUNITIES SCREENSHOT]
+<img width="1085" height="820" alt="Screenshot 2026-12-02 at 11 52 04 PM" src="https://github.com/user-attachments/assets/d976a2cd-ddb1-4af5-a384-dec189a0481e" />
 
 Show bookmarked opportunities retrieved from the database.
 
 ### Design Problem Example 1 — Inconsistent Interface Layouts
 
-During the project, the team identified differences between the Discover page and Opportunity Details page.
+During our UX evaluation, we noticed differences between the Discover page and the Opportunity Details page.
 
-Different visual layouts can make navigation less consistent for students.
+The Discover page uses a light background, rounded opportunity cards, and a consistent navigation bar. The Opportunity Details page uses a gray background, a much larger heading, and a different two-column layout.
 
-**Design lesson:** Related screens should follow consistent layout and navigation patterns.
+Although both pages work, these differences make the transition between searching for opportunities and viewing their details feel less consistent.
 
-[INSERT SCREENSHOT SHOWING THE RELEVANT INTERFACE DIFFERENCE]
+**Design Lesson:** Related pages should use consistent colors, spacing, headings, and navigation to create a better user experience.
 
-**Status:** The team identified this as an improvement opportunity. Do not mark it resolved unless the updated interface has been implemented and verified.
+**Future Improvement:** We plan to update the Opportunity Details page so its design matches the Discover page more closely.
+
+**Status:** Identified during UX evaluation. This improvement has not yet been implemented.
+
+<img width="1115" height="880" alt="Screenshot 2026-12-02 at 11 52 48 PM" src="https://github.com/user-attachments/assets/80fa8e7f-d5b1-4453-abd8-0053646d273f" />
+
 
 ### Design Problem Example 2 — Search Results Wording
 
-The team identified an example where a singular search result was displayed using plural wording, such as `1 RESULTS`.
+During our UX evaluation, we identified inconsistent wording in the search results counter.
 
-Although this is a small issue, clear and grammatically correct interface labels improve usability.
+When we searched for "AI Engineering," the application displayed "1 result found" below the heading but "1 RESULTS" in the result-count badge.
 
-**Design lesson:** User-facing feedback should accurately describe the information displayed.
+This is a small usability problem because the badge uses plural wording even when only one opportunity is displayed.
 
-[INSERT SCREENSHOT SHOWING THE SEARCH RESULTS WORDING]
+**Design Lesson:** User-facing labels should accurately reflect the number of results and use clear, consistent wording.
 
-**Status:** Confirm whether this issue was fixed in the final application before describing it as resolved.
+**Future Improvement:** Update the results counter to display "1 RESULT" for one matching opportunity and "RESULTS" for multiple matches.
+
+**Status:** Identified during UX evaluation and documented for future improvement.
+
+<img width="1119" height="832" alt="Screenshot 2026-12-02 at 11 53 33 PM" src="https://github.com/user-attachments/assets/a91bd2f1-328d-4956-aaa6-6abc995e0a05" />
+
 
 ## What's Next for MasonCompass
 
