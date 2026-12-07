@@ -282,6 +282,10 @@ The GTA initially reported difficulty finding the Software Reuse documentation.
 
 A team member directed the GTA to the Deliverable 4 materials containing the information. According to the team representative, the GTA subsequently updated the grade.
 
+**GTA Clarification – December 3, 2026**
+
+On December 3, 2026, our GTA clarified by email that implementing the Patriot AI feature would satisfy the final feature agreement, with no additional secondary feature required. Our team implemented Patriot AI within Personalized Recommendations to meet this requirement.
+
 ### Final Feature Discussion
 
 The team does not recall a specific agreement being finalized for an additional Deliverable 5 feature during the November 20 meeting.
